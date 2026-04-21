@@ -1,1 +1,1 @@
-# https-github.com-ono-tebe-nado-ad
+https://github.com/atriallw/ono-tebe-nado-ad
